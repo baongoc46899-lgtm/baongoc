@@ -1,0 +1,9 @@
+{
+  "name": "EduAI - Sáng Tạo Số Văn Minh",
+  "description": "Nền tảng hướng dẫn học sinh ứng dụng AI sáng tạo nội dung lành mạnh và tôn trọng bản quyền.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
